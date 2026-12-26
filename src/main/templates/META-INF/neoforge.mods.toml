@@ -89,7 +89,7 @@ config="${mod_id}.mixins.json"
     side="BOTH"
 
 # Spectrum is required — this mod contributes head items to Spectrum's #c:skulls tag
-# and a spectrum:treasure_hunter loot modifier entry for every supported mob.
+# and a spectrum:trophy_hunter loot modifier entry for every supported mob.
 [[dependencies."${mod_id}"]]
     modId="spectrum"
     type="required"

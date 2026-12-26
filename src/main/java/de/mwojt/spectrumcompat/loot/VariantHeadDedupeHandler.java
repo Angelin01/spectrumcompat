@@ -17,7 +17,7 @@ import java.util.Map;
  *
  * <p>Runs on {@link LivingDropsEvent}, which fires <i>after</i> all
  * {@code IGlobalLootModifier}s have contributed to the drop list (both Spectrum's
- * {@code treasure_hunter} generic-head drop and our own variant-filtered entry
+ * {@code trophy_hunter} generic-head drop and our own variant-filtered entry
  * in {@code vanillabackport_heads.json}). This sidesteps the cross-mod loot-
  * modifier ordering problem entirely — by the time this handler fires, the
  * generic head is either in the list (and we remove it) or it isn't (and the

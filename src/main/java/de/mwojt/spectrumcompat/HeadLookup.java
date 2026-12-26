@@ -110,7 +110,7 @@ public final class HeadLookup {
      * Mutate {@code entityCompound} to add the variant-identifying NBT for the
      * given {@link HeadType}. No-op for non-variant heads. Called by the
      * Spawner-Creature-Change mixin so the changed spawner produces the correct
-     * variant, not a random default — matching the same NBT the treasure_hunter
+     * variant, not a random default — matching the same NBT the trophy_hunter
      * loot modifier filters on.
      */
     public static void applyVariantNbt(HeadType type, CompoundTag entityCompound) {
