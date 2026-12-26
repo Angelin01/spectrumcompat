@@ -21,7 +21,7 @@ public class SpectrumSkullBlockMixin {
     // We deliberately do NOT inject into getSkullType(EntityType) — that would
     // enable MemoryToHeadRecipe.canCraftWithStacks for our memories, but
     // SpectrumDamageTypes.mobHeadDrop() has no weaponItem, so
-    // TreasureHunterLootModifier bails out before our head can be emitted. Result
+    // TrophyHunterLootModifier bails out before our head can be emitted. Result
     // would be an empty-output recipe that silently eats the player's ingredients.
     @Inject(method = "getEntityTypeOfSkullStack", at = @At("HEAD"), cancellable = true, remap = false)
     private static void spectrumcompat$entityTypeOfSkullStack(

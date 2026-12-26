@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     { "type": "neoforge:mod_loaded", "modid": "vanillabackport" }
   ],
-  "type": "spectrum:treasure_hunter",
+  "type": "spectrum:trophy_hunter",
   "conditions": [],
   "entries": [
     { "entity": { "type": "minecraft:happy_ghast" },                                      "head_stack": { "id": "spectrumcompat:happy_ghast_head" },  "drop_chance_per_level": 0.15 },

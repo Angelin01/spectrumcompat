@@ -2,7 +2,7 @@
   "neoforge:conditions": [
     { "type": "neoforge:mod_loaded", "modid": "deep_aether" }
   ],
-  "type": "spectrum:treasure_hunter",
+  "type": "spectrum:trophy_hunter",
   "conditions": [],
   "entries": [
     { "entity": { "type": "deep_aether:aerglow_fish" },                              "head_stack": { "id": "spectrumcompat:aerglow_fish_head" },         "drop_chance_per_level": 0.02 },
